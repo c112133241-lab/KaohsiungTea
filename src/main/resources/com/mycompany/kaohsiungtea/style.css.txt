@@ -1,0 +1,128 @@
+
+/* 整個程式的背景 */
+.root {
+    -fx-background-color: #FFF9F0;
+    -fx-font-family: "Microsoft JhengHei";
+}
+
+/* 店名標題 */
+.shop-title {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #70452B;
+}
+
+/* 店名下方說明 */
+.shop-subtitle {
+    -fx-font-size: 15px;
+    -fx-text-fill: #96745C;
+}
+
+/* 商品區域 */
+.product-grid {
+    -fx-background-color: #FFF9F0;
+}
+
+/* 飲料商品卡片 */
+.product-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 15px;
+    -fx-border-color: #E8D5C1;
+    -fx-border-radius: 15px;
+    -fx-border-width: 1px;
+}
+
+.product-card:hover {
+    -fx-background-color: #FFF0DE;
+    -fx-border-color: #B98B65;
+}
+
+/* 飲料名稱 */
+.product-name {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #70452B;
+}
+
+/* 飲料價格 */
+.product-price {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #B66A36;
+}
+
+/* 所有按鈕 */
+.button {
+    -fx-background-color: #8B5E3C;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+    -fx-padding: 9px 15px;
+}
+
+.button:hover {
+    -fx-background-color: #A87952;
+}
+
+.button:pressed {
+    -fx-background-color: #68432D;
+}
+
+/* 購物車區域 */
+.cart-box {
+    -fx-background-color: #F5E8D9;
+    -fx-background-radius: 15px;
+    -fx-border-color: #E5C7A5;
+    -fx-border-radius: 15px;
+    -fx-border-width: 1px;
+}
+
+/* 購物車標題 */
+.cart-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #70452B;
+}
+
+/* 數量輸入框 */
+.quantity-field {
+    -fx-background-color: white;
+    -fx-border-color: #C9A889;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-font-size: 15px;
+    -fx-padding: 10px;
+}
+
+.quantity-field:focused {
+    -fx-border-color: #8B5E3C;
+    -fx-border-width: 2px;
+}
+
+/* 購物車清單 */
+.cart-list {
+    -fx-background-color: white;
+    -fx-border-color: #E5C7A5;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.cart-list .list-cell {
+    -fx-font-size: 13px;
+    -fx-text-fill: #70452B;
+    -fx-padding: 10px;
+}
+
+.cart-list .list-cell:selected {
+    -fx-background-color: #EAD3BA;
+    -fx-text-fill: #70452B;
+}
+
+/* 總金額 */
+.total-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #A6532A;
+}
