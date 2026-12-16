@@ -2,40 +2,36 @@
 package com.mycompany.kaohsiungtea;
 
 import java.util.ArrayList;
+import java.util.List;
 
 public class Order {
 
-    // 建立一個清單，用來存放客人點的飲料
-    private ArrayList<Drink> drinks = new ArrayList<>();
+    private List<OrderItem> items = new ArrayList<>();
 
-    // 將飲料加入訂單
-    public void addDrink(Drink drink) {
-        drinks.add(drink);
+    public void addDrink(OrderItem item) {
+        items.add(item);
     }
 
-    // 將飲料從訂單刪除
-    public void removeDrink(Drink drink) {
-        drinks.remove(drink);
+    public List<OrderItem> getItems() {
+        return items;
     }
 
-    // 計算訂單總金額
     public int getTotal() {
+
         int total = 0;
 
-        for (Drink drink : drinks) {
-            total += drink.getPrice();
+        for (OrderItem item : items) {
+            total += item.getSubtotal();
         }
 
         return total;
     }
 
-    // 取得所有飲料
-    public ArrayList<Drink> getDrinks() {
-        return drinks;
+    public void clearOrder() {
+        items.clear();
     }
 
-    // 清空訂單
-    public void clearOrder() {
-        drinks.clear();
+    public boolean isEmpty() {
+        return items.isEmpty();
     }
 }

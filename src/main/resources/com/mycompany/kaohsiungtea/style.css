@@ -1,0 +1,232 @@
+
+.root {
+    -fx-background-color: #FFF9F0;
+    -fx-font-family: "Microsoft JhengHei";
+}
+
+.scroll-pane {
+    -fx-background-color: #FFF9F0;
+    -fx-background: #FFF9F0;
+    -fx-border-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: #FFF9F0;
+}
+
+.shop-title {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #70452B;
+}
+
+.shop-subtitle {
+    -fx-font-size: 15px;
+    -fx-text-fill: #96745C;
+}
+
+.product-grid {
+    -fx-background-color: #FFF9F0;
+}
+
+.product-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 18px;
+    -fx-border-color: #E8D5C1;
+    -fx-border-radius: 18px;
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(gaussian, rgba(112,69,43,0.10), 10, 0, 0, 3);
+}
+
+.product-card:hover {
+    -fx-background-color: #FFF0DE;
+    -fx-border-color: #B98B65;
+    -fx-effect: dropshadow(gaussian, rgba(112,69,43,0.20), 14, 0, 0, 4);
+}
+
+.product-name {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #70452B;
+}
+
+.product-price {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #B66A36;
+}
+
+.button {
+    -fx-background-color: #8B5E3C;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+    -fx-padding: 10px 16px;
+}
+
+.button:hover {
+    -fx-background-color: #A87952;
+}
+
+.button:pressed {
+    -fx-background-color: #68432D;
+}
+
+.cart-box {
+    -fx-background-color: #F5E8D9;
+    -fx-background-radius: 18px;
+    -fx-border-color: #E5C7A5;
+    -fx-border-radius: 18px;
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(gaussian, rgba(112,69,43,0.12), 12, 0, 0, 3);
+}
+
+.cart-title {
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #70452B;
+}
+
+.label {
+    -fx-text-fill: #70452B;
+    -fx-font-size: 14px;
+}
+
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #D8B99B;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-font-size: 14px;
+    -fx-padding: 10px;
+}
+
+.text-field:focused {
+    -fx-border-color: #8B5E3C;
+    -fx-border-width: 2px;
+}
+
+.coupon-field {
+    -fx-background-color: #FFF1DF;
+    -fx-control-inner-background: #FFF1DF;
+    -fx-border-color: #D8B99B;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-font-size: 14px;
+    -fx-padding: 11px;
+}
+
+.coupon-field:focused {
+    -fx-background-color: #FFF8EF;
+    -fx-control-inner-background: #FFF8EF;
+    -fx-border-color: #A87952;
+    -fx-border-width: 2px;
+}
+
+.coupon-hint {
+    -fx-font-size: 11px;
+    -fx-text-fill: #A87952;
+    -fx-wrap-text: true;
+}
+
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #D8B99B;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-font-size: 14px;
+}
+
+.combo-box:hover {
+    -fx-border-color: #8B5E3C;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #70452B;
+}
+
+.check-box {
+    -fx-font-size: 14px;
+    -fx-text-fill: #70452B;
+}
+
+.check-box .box {
+    -fx-background-color: white;
+    -fx-border-color: #C9A889;
+    -fx-border-radius: 4px;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #8B5E3C;
+}
+
+.cart-list,
+.ranking-list {
+    -fx-background-color: white;
+    -fx-border-color: #E5C7A5;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+}
+
+.cart-list .list-cell,
+.ranking-list .list-cell {
+    -fx-background-color: white;
+    -fx-font-size: 13px;
+    -fx-text-fill: #70452B;
+    -fx-padding: 10px;
+}
+
+.cart-list .list-cell:selected,
+.ranking-list .list-cell:selected {
+    -fx-background-color: #EAD3BA;
+    -fx-text-fill: #70452B;
+}
+
+.ranking-box {
+    -fx-background-color: #F5E8D9;
+    -fx-background-radius: 15px;
+    -fx-border-color: #E5C7A5;
+    -fx-border-radius: 15px;
+    -fx-border-width: 1px;
+}
+
+.total-label {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #A6532A;
+}
+
+.discount-label {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #B66A36;
+}
+
+.final-total-label {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #8B4528;
+}
+
+.scroll-bar:vertical {
+    -fx-background-color: #F5E8D9;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #C49A75;
+    -fx-background-radius: 10px;
+}
+
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #A87952;
+}
+
+.alert {
+    -fx-font-family: "Microsoft JhengHei";
+}
