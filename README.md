@@ -33,7 +33,7 @@
 
 ### 錯誤提示畫面
 
-![錯誤提示](<img width="1557" height="1003" alt="messageImage_1797398452726" src="https://github.com/user-attachments/assets/ff63772c-30cb-4854-94fd-693f6a14a51f" />
+![錯誤提示](<img width="1557" height="1003" alt="messageImage_1797398452726" src="https://github.com/user-attachments/assets/74f9188e-30c4-4d83-90c6-76855208e351" />
 )
 
 ## 五、操作影片
