@@ -45,6 +45,23 @@ https://youtu.be/xtAnHECvRn8
 - screenshots：系統畫面截圖
 - pom.xml：Maven 專案設定
 
+KaohsiungTea
+├── pom.xml
+└── src
+    └── main
+        ├── java
+        │   └── com
+        │       └── mycompany
+        │           └── kaohsiungtea
+        │               ├── Main.java
+        │               ├── Drink.java
+        │               └── Order.java
+        └── resources
+            └── com
+                └── mycompany
+                    └── kaohsiungtea
+                        └── style.css
+
 ## 七、作者
 
 作者：葉亞諭 c112133241 應用英語系四年級
