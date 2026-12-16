@@ -27,8 +27,8 @@
 
 ### 主畫面
 
-![主畫面](<img width="1560" height="1014" alt="messageImage_1797398486283" src="https://github.com/user-attachments/assets/e778178f-8ce3-4d60-a0ba-1ebb61adeb08" />
-)
+![主畫面]<img width="1560" height="1014" alt="messageImage_1797398486283" src="https://github.com/user-attachments/assets/e778178f-8ce3-4d60-a0ba-1ebb61adeb08" />>
+
 
 ### 錯誤提示畫面
 
