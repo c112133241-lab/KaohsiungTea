@@ -27,11 +27,14 @@
 
 ### 主畫面
 
-![主畫面](<img width="1560" height="1014" alt="messageImage_1797398486283" src="https://github.com/user-attachments/assets/e778178f-8ce3-4d60-a0ba-1ebb61adeb08" />)
+![主畫面](<img width="1560" height="1014" alt="messageImage_1797398486283" src="https://github.com/user-attachments/assets/e778178f-8ce3-4d60-a0ba-1ebb61adeb08" />>
+)
 
 ### 錯誤提示畫面
 
-![錯誤提示](<img width="1557" height="1003" alt="messageImage_1797398452726" src="https://github.com/user-attachments/assets/e9f1ee45-7827-4443-8563-2ad45d4ae342" />)
+![錯誤提示](<img width="1557" height="1003" alt="messageImage_1797398452726" src="https://github.com/user-attachments/assets/e9f1ee45-7827-4443-8563-2ad45d4ae342" />
+>
+>)
 
 ## 五、操作影片
 
